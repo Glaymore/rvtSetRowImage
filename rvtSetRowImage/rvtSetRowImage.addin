@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<AddInId>8be58b78-bcb0-4c50-b6b5-5d533df25dbb</AddInId>
+		<Name>rvtSetRowImage</Name>
+		<Assembly>rvtSetRowImage/rvtSetRowImage.dll</Assembly>
+		<FullClassName>rvtSetRowImage.rvtSetRowImageApp</FullClassName>
+		<VendorId>Kamentsev</VendorId>
+		<VendorDescription>BIM/Kamentsev</VendorDescription>
+		<Version>1.0</Version>
+	</AddIn>
+</RevitAddIns>
